@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cosmic-dark: #0f172a;
+  --color-cosmic-accent: #38bdf8;
+  --color-cosmic-glow: #0284c7;
+}
+
+body {
+  background-color: var(--color-cosmic-dark);
+  color: white;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}

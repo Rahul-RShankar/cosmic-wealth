@@ -1,0 +1,5 @@
+﻿
+> frontend@0.0.0 build
+> tsc -b && vite build
+
+src/pages/Ecosystem/ExperimentBoard.tsx(20,11): error TS6133: 'token' is declared but its value is never read.
